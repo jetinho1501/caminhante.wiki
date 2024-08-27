@@ -16,6 +16,7 @@ function inicializaCores() {
   fill("black");
   textSize(64);
   textAlign(CENTER, CENTER);
+https://editor.p5js.org/jether/sketches/igZytfWdO
 }
 
 function draw() {
